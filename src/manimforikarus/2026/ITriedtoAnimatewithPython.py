@@ -1,6 +1,8 @@
 ## Manimations for ikarus's video I Tried to Animate with Python
 from manim import *
 from manim.camera.camera import Camera
+from manim.camera.multi_camera import MultiCamera
+from manim.constants import DEFAULT_MOBJECT_TO_EDGE_BUFFER, ORIGIN, RIGHT, UP
 ikarus_gold = ManimColor.from_rgb((239, 191, 4))
 ikarus_purple = ManimColor.from_rgb((20, 2, 30))
 class IkarusScene(Scene):
@@ -169,5 +171,48 @@ class ZoomScaling(IkarusScene):
         self.play(Transform(txt3, Text("8x", font_size = 128).next_to(txt1, DOWN)), Transform(txt4, Text("8x", font_size = 128).next_to(txt2, DOWN)))
         self.play(Transform(txt3, Text("16x", font_size = 128).next_to(txt1, DOWN)), Transform(txt4, Text("16x", font_size = 128).next_to(txt2, DOWN)))
         self.wait(3)
-        
-
+class ExplainingUV(IkarusScene):
+    """Explains the Python package manager UV"""
+    def construct(self):
+        img1 = ImageMobject("uv_logo").scale(1.25).shift(UP)
+        txt1 = Text("Python Project Manager", font_size = 96).next_to(img1, DOWN).shift(DOWN)
+        self.play(FadeIn(img1))
+        self.wait(3)
+        self.play(Write(txt1))
+        self.wait(3)
+class ExplainingManimSideview(IkarusScene):
+    """Explains the extension Manim Sideview"""
+    def construct(self):
+        img1 = ImageMobject("manim_sideview_logo").scale(0.3).shift(UP)
+        txt1 = Text("Manim Sideview", font_size = 128).next_to(img1, DOWN)
+        self.play(FadeIn(img1), Write(txt1))
+        self.wait(3)
+class ExplainingMandelbrotMethod(IkarusScene):
+    """Explains how the Mandelbrot Set was estimated with a method"""
+    def construct(self):
+        txt1 = Text("Is c in the Mandelbrot Set?", font_size = 72).shift(UP * 3)
+        tbl1 = MobjectTable([[Tex(r"$0$"), Tex(r"$c$")], [Tex(r"$1$"), Tex(r"$f(c)$")], [Tex(r"$2$"), Tex(r"$f^2(c)$")], [Tex(r"$3$"), Tex(r"$f^3(c)$")], [Tex(r"$4$"), Tex(r"$f^4(c)$")]]).shift(DOWN)
+        tex1 = Tex(r"$f^n(x) > 2\Rightarrow n$", font_size = 128).shift(UP)
+        txt2 = Text("else return iterations", font_size = 96).next_to(tex1, DOWN)
+        self.play(Write(txt1))
+        self.wait(3)
+        self.play(tbl1.create(run_time = 3))
+        self.wait(3)
+        self.play(FadeOut(tbl1), Write(tex1))
+        self.wait(3)
+        self.play(Write(txt2))
+        self.wait(3)
+class ExplainingZoomedScene(ZoomedScene):
+    """Explains the Zoomed Scene's function"""
+    def __init__(self, camera_class = MultiCamera, zoomed_display_height = 3, zoomed_display_width = 3, zoomed_display_center = None, zoomed_display_corner = UP + RIGHT, zoomed_display_corner_buff = DEFAULT_MOBJECT_TO_EDGE_BUFFER, zoomed_camera_config = { "default_frame_stroke_width": 2,"background_opacity": 1 }, zoomed_camera_image_mobject_config = {}, zoomed_camera_frame_starting_position = ORIGIN, zoom_factor = 0.15, image_frame_stroke_width = 3, zoom_activated = False, **kwargs):
+        super().__init__(camera_class, zoomed_display_height, zoomed_display_width, zoomed_display_center, zoomed_display_corner, zoomed_display_corner_buff, zoomed_camera_config, zoomed_camera_image_mobject_config, zoomed_camera_frame_starting_position, zoom_factor, image_frame_stroke_width, zoom_activated, **kwargs)
+        self.zoom_factor = 0.5
+    def construct(self):
+        self.camera.background_color = ikarus_purple
+        txt1 = Text("Zoomed Scene", font_size = 128)
+        self.play(Write(txt1))
+        self.wait(3)
+        self.activate_zooming(False)
+        self.play(self.zoomed_camera.frame.animate.shift(LEFT * 2))
+        self.play(self.zoomed_camera.frame.animate.shift(RIGHT * 2))
+        self.wait(3)

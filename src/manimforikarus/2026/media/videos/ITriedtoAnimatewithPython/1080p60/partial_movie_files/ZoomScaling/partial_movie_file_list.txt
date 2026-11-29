@@ -6,3 +6,4 @@ file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos
 file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/367f3bf7cfa717d03bf33d5b7c0166da3b05b034e4a3a9dc9684fc6dcac9a689.mp4'
 file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/e68b95dd960f246bbc3be6b0b1f618e5c907a684fa804ea1a8f4fccc32591af4.mp4'
 file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/e0e5bdb3265bfa96e7002443dc1d1bf32c982975495f6c02d26b6209cffefd4e.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/0f388622c7f08eab007cb86c0fd2dd91e9c49d53416a90f62a26f756a39a861b.mp4'

@@ -1,0 +1,6 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ExplainingZoomedScene/f187249c958b3c64395e02dfb5f42c7a41812281a1d9d4d529b17fa5417d6e34.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ExplainingZoomedScene/430a2be8f547c4c3532be4cac4f0f1d8ff1b34ce50a3f6628b485f6447e02dc8.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ExplainingZoomedScene/4d64d7e0e892d938cbc9727e223122959ac583ce93549a591f1a6e88f28a8f6b.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ExplainingZoomedScene/5043a892196c8229dde08ce002cc0765729d2175bb56e43be13d39df631f713c.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ExplainingZoomedScene/39e74c9d08272397e015e63a71fb1d908ff3509bbe05fe9eca4802122c17cb0c.mp4'

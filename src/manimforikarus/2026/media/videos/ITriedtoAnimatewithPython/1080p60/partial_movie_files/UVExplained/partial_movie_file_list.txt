@@ -1,0 +1,5 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/UVExplained/a8ee81913abf913364ef6436f6bf529505db984cc71c256dfd356e1d8d76b7fd.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/UVExplained/a5e0f98166c9019c9b676f7f537e585e58430e5a836c13cf3093bce0d6ee6629.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/UVExplained/92ad7421eaa92a1b0637f12217c171fdb967cc5a2c1d4c7a227ecac832504466.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/UVExplained/203e0fcce8d1e251593c469f0ce9f94c9023e3f4ed5c03a74986f5483f55c767.mp4'
