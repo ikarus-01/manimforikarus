@@ -154,6 +154,20 @@ class ExplainingTheMandelbrotSet(IkarusScene):
             num1 = num1 * num1 + num1
             self.play(Transform(d2, Dot(cp2.number_to_point(num1))))
         self.wait(3)
-
+class ZoomScaling(IkarusScene):
+    """Explains how the zoom and resolution of the Mandelbrot Set will proportionally scale"""
+    def construct(self):
+        txt1 = Text("Zoom", font_size = 96).shift(LEFT * 4, UP * 2)
+        txt2 = Text("Resolution", font_size = 96).shift(RIGHT * 3, UP * 2)
+        txt3 = Text("0x", font_size = 128).next_to(txt1, DOWN)
+        txt4 = Text.copy(txt3).next_to(txt2, DOWN)
+        self.play(Write(txt1), Write(txt2))
+        self.wait(3)
+        self.play(Write(txt3), Write(txt4))
+        self.play(Transform(txt3, Text("2x", font_size = 128).next_to(txt1, DOWN)), Transform(txt4, Text("2x", font_size = 128).next_to(txt2, DOWN)))
+        self.play(Transform(txt3, Text("4x", font_size = 128).next_to(txt1, DOWN)), Transform(txt4, Text("4x", font_size = 128).next_to(txt2, DOWN)))
+        self.play(Transform(txt3, Text("8x", font_size = 128).next_to(txt1, DOWN)), Transform(txt4, Text("8x", font_size = 128).next_to(txt2, DOWN)))
+        self.play(Transform(txt3, Text("16x", font_size = 128).next_to(txt1, DOWN)), Transform(txt4, Text("16x", font_size = 128).next_to(txt2, DOWN)))
+        self.wait(3)
         
 

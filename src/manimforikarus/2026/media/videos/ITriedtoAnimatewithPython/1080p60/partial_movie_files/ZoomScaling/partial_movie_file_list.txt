@@ -1,0 +1,8 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/845cce164f26628316265dd9839fdffec024fdf4e7c37454471694ebcac0df03.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/972fb8a35034506736c59d8a59e2df2287ef3a63f6744e7ec847447662c21304.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/ae41dee8a7d7aab1bda7f67dc6160d62d25ca8e721635581f898772dfbcaff9e.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/ed47ee79f6577a420ae875c31d0662c065038296dcc0bd6c1742611d2921adff.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/367f3bf7cfa717d03bf33d5b7c0166da3b05b034e4a3a9dc9684fc6dcac9a689.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/e68b95dd960f246bbc3be6b0b1f618e5c907a684fa804ea1a8f4fccc32591af4.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITriedtoAnimatewithPython/1080p60/partial_movie_files/ZoomScaling/e0e5bdb3265bfa96e7002443dc1d1bf32c982975495f6c02d26b6209cffefd4e.mp4'
