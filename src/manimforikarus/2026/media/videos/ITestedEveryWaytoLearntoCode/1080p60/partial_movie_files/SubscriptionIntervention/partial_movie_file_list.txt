@@ -1,0 +1,5 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/SubscriptionIntervention/1df4068ec27993501cc5f1babf488bd70e68558157a18cf359efe23a605d2b94.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/SubscriptionIntervention/0a28f963944e2987ca772a297a13fbdd5441a940985633104385ad42f09231d7.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/SubscriptionIntervention/606fd355bc30cf1668301e880d4ae7764894005c88bf790980b3993128fc1820.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/SubscriptionIntervention/47a24edc86d7500e9d7a601682f69439be3ba01c3496dc603fc95bd4d0101ef2.mp4'
