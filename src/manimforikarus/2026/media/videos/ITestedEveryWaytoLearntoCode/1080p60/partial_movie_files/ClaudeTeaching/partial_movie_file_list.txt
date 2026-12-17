@@ -1,0 +1,6 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/ClaudeTeaching/c840cf878c6b8094419748a714b4a02fca186b0fd310eab60b04f8817bfe5d55.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/ClaudeTeaching/6c6b4be011750ee3de28e5d27fb52e61b50229b5361bf45069c3aadcf4148de6.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/ClaudeTeaching/9516972cb8926f5f6f466f4c20ab4c97d7b4748732bbfd082111c91964696fe4.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/ClaudeTeaching/1a8d468ee50dfed7b786807915f3e35fd27ab9ef2c2cefa820f66df9a4652577.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/ClaudeTeaching/01a325caa65e21f07cfc0c8d21bc7d3784b4898feefcd04d83431c90a02f9965.mp4'

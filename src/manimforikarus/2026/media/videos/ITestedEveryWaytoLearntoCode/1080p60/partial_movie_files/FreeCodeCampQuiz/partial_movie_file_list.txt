@@ -1,0 +1,6 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/FreeCodeCampQuiz/0f381b8b1d3706eeacc4aa67fd33508bb121dca8ea567295aab0572dcdd6e2d5.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/FreeCodeCampQuiz/76f94b4e0d3cb699977b56554fadb31f3a34b017b336f6b671802370ddb2705f.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/FreeCodeCampQuiz/81b20fdbac54488793b2d5b7e58581ef97da6c0167a2fb0df561ad27f7712081.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/FreeCodeCampQuiz/bdb017a279fce8999e78fe18f72c3bf60e8a03fcfb3d362963400f91b4ae346d.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/FreeCodeCampQuiz/54fdd116a4813bb1ff91c8bde6047535af8d64eab882685685b7271e3fae4a66.mp4'

@@ -1,0 +1,5 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/OdinProjectSyntax/35befb6b860b337b857f5b34e9040dfd72590a7f137c9537c4578a44111d2d96.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/OdinProjectSyntax/45db2b9a8e5d97107d8b2867f01059067bba095bb7dd4de84e2b23f57cec992e.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/OdinProjectSyntax/ba632371201e54c0ba1a3b72e2cf9d93219e74b5dacd8ddcb2dd40f3c8c17c5c.mp4'
+file 'file:/Users/danieljang/manimforikarus/src/manimforikarus/2026/media/videos/ITestedEveryWaytoLearntoCode/1080p60/partial_movie_files/OdinProjectSyntax/e7cec55ab6a7509b524165f47c1ed5f36dda0ebfc13317fbddbdcc3316613ec2.mp4'
