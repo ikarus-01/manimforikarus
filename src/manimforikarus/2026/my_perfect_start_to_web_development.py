@@ -1,2 +1,30 @@
 from manim import *
 from ikarus_assets import *
+
+class ConceptsList(IkarusScene):
+    def construct(self):
+        base = Text("1", color = ikarus_gold, font_size = 96)
+        base_shape = Square(side_length = 5.5, color = ikarus_gold, fill_color = ikarus_gold, fill_opacity = 0.3).rotate(45 * DEGREES)
+        circle = Circle(radius = 3, color = ikarus_gold, fill_color = ikarus_gold, fill_opacity = 0.3)
+        rectangle = Rectangle(height = 4, width = 10, color = ikarus_gold, fill_color = ikarus_gold, fill_opacity = 0.3)
+        triangle = Triangle(radius = 5, color = ikarus_gold, fill_color = ikarus_gold, fill_opacity = 0.3).shift(DOWN)
+        num2 = Text("2", color = ikarus_gold, font_size = 96)
+        num3 = Text("3", color = ikarus_gold, font_size = 96)
+        num4 = Text("4", color = ikarus_gold, font_size = 96)
+        txt1 = Text("How to Learn", font_size = 64)
+        txt2 = Text("Internet Basics", font_size = 64)
+        txt3 = Text("Command Shell Basics", font_size = 64)
+        txt4 = Text("Git Basics", font_size = 64)
+        self.wait(3)
+        self.play(Write(base), Create(base_shape ))
+        self.play(Transform(base, txt1), Rotate(base_shape, 45 * DEGREES))
+        self.wait(3)
+        self.play(Transform(base, num2), Transform(base_shape, circle))
+        self.play(Transform(base, txt2))
+        self.wait(3)
+        self.play(Transform(base, num3), Transform(base_shape, rectangle))
+        self.play(Transform(base, txt3))
+        self.wait(3) 
+        self.play(Transform(base, num4), Transform(base_shape, triangle))
+        self.play(Transform(base, txt4))
+        self.wait(3)
