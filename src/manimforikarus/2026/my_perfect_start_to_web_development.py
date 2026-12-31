@@ -35,7 +35,7 @@ class WebExplanation(IkarusScene):
         web_shape = Square(side_length = 3, color = ikarus_gold, fill_color = ikarus_gold, fill_opacity = 0.3).rotate(45 * DEGREES)
         web_group = VGroup(web_text, web_shape)
         internet_text = Text("Internet", color = BLUE, font_size = 64)
-        internet_shape = Circle(radius = 2, color = BLUE, fill_color = BLUE, fill_opacity = 0.3).rotate(45 * DEGREES)
+        internet_shape = Circle(radius = 2, color = BLUE, fill_color = BLUE, fill_opacity = 0.3)
         internet_container = Rectangle(width = 10, height = 4, color = BLUE, fill_color = BLUE, fill_opacity = 0.3)
         internet_explanation = Text("Actual hardware and infrastructure\n of wires and connections that we need \nto do everything on the web.", font_size = 36)
         internet_group = VGroup(internet_text, internet_shape).shift(RIGHT * 2)
@@ -49,5 +49,31 @@ class WebExplanation(IkarusScene):
         self.play(Write(internet_explanation, run_time = 5))
         self.wait(4)
 
-        
+class ShellExplanation(IkarusScene):
+    def construct(self):
+        command_shape = Circle(radius = 2, color = ikarus_gold, fill_color = ikarus_gold, fill_opacity = 0.3).shift(LEFT * 3)
+        command_text_base = Text("mkdir", font_size = 48).shift(LEFT * 3)
+        command_text_open = Text("cd", font_size = 48).shift(LEFT * 3)
+        command_text_see = Text("ls", font_size = 48).shift(LEFT * 3)
+        command_text_delete = Text("rm", font_size = 48).shift(LEFT * 3)
+        command_text_explained = Text("Download and run things \n just like you do in \n your desktop by clicking.")
+        command_text_container = Rectangle(height = 4, width = 10, color = ikarus_gold, fill_color = ikarus_gold, fill_opacity = 0.3)
+        command_group = VGroup(command_shape, command_text_base)
+        folder_base = Square(side_length = 3, color = PURPLE, fill_color = PURPLE, fill_opacity = 0.3).shift(RIGHT * 3).rotate(45 * DEGREES)
+        folder_opened = Circle(radius = 3, color = PURPLE, fill_color = PURPLE, fill_opacity = 0.3).shift(RIGHT * 3)
+        file_text = Text("my_file.py").shift(RIGHT * 3)
+        self.wait(3)
+        self.play(Write(command_group), Create(folder_base),run_time = 0.3)
+        self.wait(3) 
+        self.play(Transform(command_text_base, command_text_open), Transform(folder_base, folder_opened), run_time = 0.3)
+        self.wait(3) 
+        self.play(Transform(command_text_base, command_text_see), Write(file_text), run_time = 0.3)
+        self.wait(3) 
+        self.play(Transform(command_text_base, command_text_delete), FadeOut(file_text), run_time = 0.3)
+        self.wait(3)
+        self.play(FadeOut(folder_base, command_text_base), Transform(command_shape, command_text_container), run_time = 0.5)
+        self.wait(3)
+        self.play(Write(command_text_explained), run_time = 3)
+        self.wait(3)
+
     
